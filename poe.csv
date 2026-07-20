@@ -1,0 +1,60 @@
+Reference	Qty	Value	DNP	Exclude from BOM	Exclude from Board	Footprint	Datasheet	PROD_ID	#
+BZ1	1	Buzzer_5V				Buzzer_Beeper:MagneticBuzzer_ProSignal_ABT-410-RC			1
+C1,C14	2	10uF				PCM_4ms_Capacitor:C_0603	https://www.yageo.com/upload/media/product/productsearch/datasheet/mlcc/UPY-GP_NP0_16V-to-50V_18.pdf		2
+C2,C10,C16,C17,C18,C19,C20,C21	8	100nF				PCM_4ms_Capacitor:C_0603	https://www.yageo.com/upload/media/product/productsearch/datasheet/mlcc/UPY-GP_NP0_16V-to-50V_18.pdf		3
+C3,C4,C12,C13	4	22uF				PCM_4ms_Capacitor:C_1206	https://www.yageo.com/upload/media/product/productsearch/datasheet/mlcc/UPY-GP_NP0_16V-to-50V_18.pdf		4
+C5,C6,C27	3	10uF				PCM_4ms_Capacitor:C_1210	https://www.yageo.com/upload/media/product/productsearch/datasheet/mlcc/UPY-GP_NP0_16V-to-50V_18.pdf		5
+C7	1	100nF				PCM_4ms_Capacitor:C_1210	https://www.yageo.com/upload/media/product/productsearch/datasheet/mlcc/UPY-GP_NP0_16V-to-50V_18.pdf		6
+C8	1	1000uF				Capacitor_SMD:CP_Elec_10x10.5			7
+C9	1	47nF				PCM_Capacitor_SMD_AKL:C_0805_2012Metric			8
+C11	1	150pF				PCM_Capacitor_SMD_AKL:C_0805_2012Metric			9
+C15	1	470uF				Capacitor_SMD:CP_Elec_10x10.5			10
+C22	1	1000uF_35V				Capacitor_SMD:CP_Elec_10x10.5			11
+C23,C24	2	2,2uF				Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	https://www.yageo.com/upload/media/product/productsearch/datasheet/mlcc/UPY-GP_NP0_16V-to-50V_18.pdf		12
+C25,C26	2	1uF				Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	https://www.yageo.com/upload/media/product/productsearch/datasheet/mlcc/UPY-GP_NP0_16V-to-50V_18.pdf		13
+D1,D6	2	SMCJ24A				PCM_Diode_SMD_AKL:D_SMC	https://www.tme.eu/Document/535c4da69331b5e4fe2b7f8cdcd9eb69/SMCJ_ser.pdf		14
+D2,D3,D4,D5	4	SS34				PCM_Diode_SMD_AKL:D_SMC	https://www.tme.eu/Document/4534c3d1273464918563ce78bdeb2ece/SS34-E3-57T.pdf		15
+D7	1	SRV05-4				PCM_Package_TO_SOT_SMD_AKL:SOT-23-6	https://www.tme.eu/Document/92be68a8ae546e7ce666ecbdb0470493/SRV05-4.pdf		16
+D8	1	SMBJ5.0A				PCM_Diode_SMD_AKL:D_SMB	https://www.tme.eu/Document/0b6222bec7e12d83185b51d73cb6a54d/SMBJ_ser.pdf		17
+D9	1	LED_3mm				LED_THT:LED_D3.0mm			18
+DZ1	1	9,1V				PCM_Diode_SMD_AKL:D_SOD-323	https://www.tme.eu/Document/6c3feb8a261e585d6c708a0721bcfcb7/BZT52CxxS_ser.pdf		19
+F1	1	12A				PCM_SparkFun-Fuse:1206			20
+F2,F3	2	4A				PCM_SparkFun-Fuse:1206			21
+H1,H2,H3,H4	4	MountingHole_M3_3.2mm_Pad				MountingHole:MountingHole_2.5mm_Pad_Via			22
+J1	1	Barrel_Jack_SMD				PCM_SparkFun-Connector:Barrel_Jack_SMD	https://tensility.s3.us-west-2.amazonaws.com/uploads/pdffiles/54-00164.pdf	CONN-08106	23
+J2	1	Peltier				Connector_Molex:Molex_Nano-Fit_105309-xx02_1x02_P2.50mm_Vertical			24
+J3	1	DewHeater				Connector_Molex:Molex_Nano-Fit_105309-xx02_1x02_P2.50mm_Vertical			25
+J4	1	Servo				Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical			26
+J5	1	Pi_HP				Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical			27
+J6	1	SCL/SCA				Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical			28
+J7	1	RX/TX				Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical			29
+J8	1	QMC5883L				Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical			30
+J9	1	BH1750				Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical			31
+J10	1	BME280				Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical			32
+J11	1	OLED				Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical			33
+J12	1	MLX90614				Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical			34
+J13	1	NEO-6M				Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical			35
+J14	1	3.3V				Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical			36
+J15	1	GPIO14				Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical			37
+J16	1	Conn_01x02				PCM_SparkFun-Connector:1x02_P2.54mm			38
+J17	1	ServoPort_08				PCM_SL_Connectors:ServoPort_08_Vertical			39
+J18	1	EXT_5V				Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical			40
+L1	1	4.7uH				Inductor_SMD:L_Vishay_IHLP-2525			41
+L2	1	4.7uH				PCM_Inductor_SMD_AKL:L_Vishay_IHLP-2525			42
+Q1	1	SUD50P04-08				Package_TO_SOT_SMD:TO-252-3_TabPin2	https://www.tme.eu/Document/1e9fe00d39be0d932e16daa0bc7be04d/FQP47P06.pdf		43
+Q2,Q3,Q5	3	AOD4184A				Package_TO_SOT_SMD:TO-252-3_TabPin2	https://www.tme.eu/Document/1e9fe00d39be0d932e16daa0bc7be04d/FQP47P06.pdf		44
+R1,R12	2	100k				PCM_Resistor_SMD_AKL:R_0805_2012Metric			45
+R2,R7,R8,R11,R14,R16,R17,R18,R19,R20,R21,R22,R32,R33	14	10k				PCM_Resistor_SMD_AKL:R_0805_2012Metric			46
+R3,R4,R6	3	0				PCM_Resistor_SMD_AKL:R_0805_2012Metric			47
+R5	1	190k				PCM_Resistor_SMD_AKL:R_0805_2012Metric			48
+R9,R10,R15	3	330				PCM_Resistor_SMD_AKL:R_0805_2012Metric			49
+R13	1	52,3k				PCM_Resistor_SMD_AKL:R_0805_2012Metric			50
+R23	1	1k				PCM_Resistor_SMD_AKL:R_0805_2012Metric			51
+R24,R25,R26,R27,R28,R29,R30,R31	8	220				PCM_Resistor_SMD_AKL:R_0805_2012Metric			52
+RN1	1	R_Pack_DIP-14				PCM_Package_DIP_AKL:DIP-14_W7.62mm_LongPads			53
+TH1	1	Thermistor_PTC				Fuse:Fuse_Bourns_MF-RG300			54
+TP2,TP3,TP4,TP5,TP6,TP7	6	0.75mm				PCM_SparkFun-Connector:TestPoint-0.75mm			55
+U1	1	AP63205WU				Package_TO_SOT_SMD:TSOT-23-6	https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf		56
+U2	1	TPS56A37RPAR				CUSTOM:custom	https://www.ti.com/lit/gpn/tps56a37		57
+U4	1	MCP1700T-3302E-MB				PCM_Package_TO_SOT_SMD_AKL:SOT-89-3	https://ww1.microchip.com/downloads/en/DeviceDoc/MCP1700-Low-Quiescent-Current-LDO-20001826E.pdf		58
+U5	1	PCA9685PW				Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm	http://www.nxp.com/docs/en/data-sheet/PCA9685.pdf		59
